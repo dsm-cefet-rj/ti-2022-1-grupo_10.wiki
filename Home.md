@@ -14,13 +14,13 @@ O usuário cadastra seus produtos, no processo vinculando seu custo, tipo de pro
 
 ## Entidades 
 
-Produto, Matéria-prima, Venda, Relatório.
+Produto, Matéria-prima, Venda, Relatório, Fornecedor.
 
 ## Casos de Uso 
 
-Manter cadastro de Produtos, manter cadastro de matérias-primas, manter cadastro de vendas, registrar produção de produtos, emitir relatório de vendas, emitir relatório de materiais mais utilizados, emitir relatório de produtos realizados, emiti relatório de tipos de produtos realizados. 
+Manter cadastro de Produtos, manter cadastro de matérias-primas, manter cadastro de vendas, manter cadastro fornecedor, registrar produção de produtos, emitir relatório de vendas, emitir relatório de materiais mais utilizados, emitir relatório de produtos realizados, emiti relatório de tipos de produtos realizados. 
 
-17 casos de uso. 
+21 casos de uso. 
 
 ## Telas a projetar 
 
