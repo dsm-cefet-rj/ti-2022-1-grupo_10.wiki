@@ -18,7 +18,7 @@ Produto, Matéria-prima, Venda, Relatório, Fornecedor.
 
 ## Casos de Uso 
 
-Manter cadastro de Produtos, manter cadastro de matérias-primas, manter cadastro de vendas, manter cadastro fornecedor, registrar produção de produtos, emitir relatório de vendas, emitir relatório de materiais mais utilizados, emitir relatório de produtos realizados, emiti relatório de tipos de produtos realizados. 
+Manter cadastro de Produtos, manter cadastro de matérias-primas, manter cadastro de vendas, manter cadastro fornecedor, registrar produção de produtos, emitir relatório de vendas, emitir relatório de materiais mais utilizados, emitir relatório de produtos realizados, emitir relatório de tipos de produtos realizados. 
 
 21 casos de uso. 
 
@@ -26,7 +26,61 @@ Manter cadastro de Produtos, manter cadastro de matérias-primas, manter cadastr
 
  
 
-Tela principal de boas-vindas, tela de cadastro de produto, tela de produção e tela de relatório. 
+Tela principal de boas-vindas, tela de cadastro de produto, tela de produção e tela de relatório.
+
+## Matriz Crud
+
+As linhas da tabela representam os casos de uso portanto utilizaremos números para representá-los:
+
+1. Manter cadastro de Produtos
+2. Manter cadastro de matérias-primas
+3. Manter cadastro de vendas
+4. Manter cadastro de fornecedores
+5. Registrar produção de produtos
+6. Emitir relatório de vendas
+7. Emitir relatório de materiais mais utilizados
+8. Emitir relatório de produtos realizados
+9. Emitir relatório de tipos de produtos realizados.
+
+
+|   |  Produto |  Matéria-prima |  Venda |  Relatório | Fornecedor  |
+| :------------: | :------------: | :------------: | :------------: | :------------: | :------------: |
+|  1 |   |   |   |   |   |
+|  2 |   |   |   |   |   |
+|  3 |   |   |   |   |   |
+|  4 |   |   |   |   |   |
+|  5 |   |   |   |   |   |
+|  6 |   |   |   |   |   |
+|  7 |   |   |   |   |   |
+|  8 |   |   |   |   |   |
+|  9 |   |   |   |   |   | |
+
+## Matriz Perfil x Funcionalidade
+
+Devido ao Estoqueasy ter apenas um perfil de acesso e todos os casos de uso fazem parte das funcionalidades acessíveis pelo usuário, a matriz Perfil x Funcionalidade ficaria desta forma:
+
+|   |  Usuário |
+| ------------ | ------------ |
+| 1  |  X |
+| 2  | X  |
+| 3  | X  |
+| 4 |  X |
+| 5  | X  |
+| 6 |  X |
+| 7  | X  |
+| 8  | X  |
+| 9  |X|
+
+## Priorização dos requisitos
+
+## Definição dos responsáveis por Entidade
+
+Gabriel Moraes - 
+Lucca Borges - 
+Marcos Paulo - 
+Matheus Maia - 
+Matheus Melo - 
+
 
 
 
