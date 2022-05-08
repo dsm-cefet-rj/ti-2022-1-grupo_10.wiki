@@ -10,8 +10,8 @@ O Estoqueasy ajuda microempreendedores e produtores artesanais a gerenciar seu n
 
 Em primeiro plano, deve-se analisar em que contexto o software estará, houve uma consulta sobre o mercado em que o software está inserido e foi simulado com base nesses dados as tabelas a serem apresentadas. Sobre o valor do produto foram consultados 3 concorrentes:
 
-1. **Concorrente X**: Entre R$99,00 e R$150,00.
-2. **Concorrente Y**: Entre R$59,90 e R$199,90.
+1. **Concorrente X**: Entre R$129,90 e R$169,90.
+2. **Concorrente Y**: Entre R$49,90 e R$159,90.
 3. **Concorrente Z**: Entre R$25,00 e R$300,00.
 
 Todos estes, sendo planos mensais. Dessa forma foi estipulado um ticket médio de:
@@ -26,9 +26,9 @@ Todos estes, sendo planos mensais. Dessa forma foi estipulado um ticket médio d
 
 * 2 Desenvolvedores Front-End (Estagiário): **R$1.500,00**.  
 
-* 1 Desenvolvedores Back-End (Estagiário): **R$1.800,00**.  
+* 1 Desenvolvedores Back-End (Estagiário): **R$1.500,00**.  
 
-		Total Mensal: R$4.800,00 
+		Total Mensal: R$4.500,00 
 
 **Gerente de Projetos:** 
 
@@ -36,9 +36,9 @@ Todos estes, sendo planos mensais. Dessa forma foi estipulado um ticket médio d
 
 		Total Mensal: R$6.500,00 
 
-Com isso o total necessário mensalmente (por 2 meses) será de **R$11.300,00**
+Com isso o total necessário mensalmente (por 2 meses) será de **R$11.000,00**
 
-**Pós-Desenvolvimento**: Apenas um desenvolvedor front-end será mantido para eventuais manutenções do software, assim como o back-end, mas não haverá mais a necessidade da presença de um gerente de projetos. Reduzindo o custo mensal para **R$3.300,00**, com possibilidade de aumento anual. 
+**Pós-Desenvolvimento**: Apenas um desenvolvedor front-end será mantido para eventuais manutenções do software, assim como o back-end, mas não haverá mais a necessidade da presença de um gerente de projetos. Reduzindo o custo mensal para **R$3.000,00**, com possibilidade de aumento anual. 
 
 Em segundo plano, para a divulgação e marketing, serão utilizadas as plataformas Google Ads e Instagram Ads. Não haverá divulgação e marketing nos 2 primeiros meses de desenvolvimento do projeto. Numa simulação de orçamento na plataforma Google Ads, foi possível observar que com um investimento mensal de R$258,00, a média de cliques no anúncio seria de 360 cliques mensais, para facilitar o cálculo, utilizaremos 1% de taxa de conversão em assinaturas pelo Google Ads. Já no Instagram Ads é visto que com um investimento mensal de R$600,00, o alcance varia entre 50 mil a 70 mil impressões, tendo em média 225 cliques mensais, utilizaremos a mesma taxa de conversão de 1% por parte do Instagram Ads. Totalizando um gasto mensal de R$858,00 com marketing. A estratégia inicial de marketing seria a cada período de 6 meses, aumentar em 2x, 3x, 4x, o investimento inicial em marketing - para viabilizar a aquisição maior de clientes. O período escolhido foi de 6 meses, que é o contrato mínimo para a assinatura. 
 
