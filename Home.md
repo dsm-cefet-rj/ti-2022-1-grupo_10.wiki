@@ -88,29 +88,33 @@ Para o cálculo do VPL, deve-se utilizar o VP Receita total e subtrair o VP Cust
 
 ### Tabela de Novos Usuários
 
-| Período| Novos Usuários| Cancelamentos| Usuários ativos| Cliques| 
+| Período| Novos Usuários| Churn Mensal (15%)| Usuários ativos| Cliques| 
 | ------------ | ------------ | ------------ | ------------ | ------------ |
-| Criar produto| C  | R  |   |   |   
-| Editar produto  | U |  R |   |  U |   
-| Ver produto  | R |   |   |   |   
-| Deletar produto |  D |   |   | U  |   
-|  Criar matéria prima |   |  C |   |   |  R 
-| Editar matéria prima |  U |  U |   |   | R  
-|  Ver matéria prima|   |  R |   |   |   
-|  Deletar matéria prima| U  | D  |   |   |   
-|  Criar Venda|  RU |   |  C |  CU |   
-| Editar  Venda| RU  |   |  U | U  |   
-|  Ver Venda|   |   | R  |   |   
-| Deletar  Venda|  RU |   | D  |  RU |   
-| Criar  Fornecedor|   |   |   |   | C  
-| Editar  Fornecedor|   | RU  |   |   | U  
-| Ver  Fornecedor|   |   |   |   |  R 
-| Deletar  Fornecedor|   | RU  |   |   |  D 
-| Registrar produção| RU  |  RU |   |  CU |   
-| Emitir relatório mais vendidos  |   |   |R   | R  |   
-| Emitir relatório de materiais mais utilizados  |   | R  |   | R  |   
-|  Emitir relatório de produtos realizados |  R |   |   | R  |   
-|  Emitir relatório de tipos de produtos realizados |  R |   |   | R  |   
+| 0 |   |   |   |   |   
+| 1 |   |   |   |   |   
+| 2 |   |   |   |   |   
+| 3 |   |   |   |   |   
+| 4 |   |   |   |   |   
+| 5 |   |   |   |   |   
+| 6 |   |   |   |   |   
+| 7 |   |   |   |   |   
+| 8 |   |   |   |   |   
+| 9 |   |   |   |   |   
+| 10 |   |   |   |   |   
+| 11 |   |   |   |   |   
+| 12 |   |   |   |   |   
+| 13 |   |   |   |   |   
+| 14 |   |   |   |   |  
+| 15 |   |   |   |   |   
+| 16 |   |   |   |   |   
+| 17 |   |   |   |   |   
+| 18 |   |   |   |   |   
+| 19 |   |   |   |   |   
+| 20 |   |   |   |   |
+| 21 |   |   |   |   | 
+| 22 |   |   |   |   | 
+| 23 |   |   |   |   |
+| 24 |   |   |   |   |     
 
 ### CAC
 
