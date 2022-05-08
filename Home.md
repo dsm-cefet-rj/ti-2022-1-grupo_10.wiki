@@ -87,7 +87,7 @@ Custo de aquisição médio de clientes neste período, ficaria em:
 
 ### Lifetime Value (LTV) 
 
-A partir de um contrato mínimo de 6 meses, o LTV se estabelece em **R$840,00** por usuário, uma vez que o valor mensal é de **R$140,00** por mês.
+A partir de um contrato mínimo de 6 meses, o LTV se estabelece em **R$840,00** por usuário, uma vez que o valor mensal é de **R$140,00**.
 
 ### Período de Retorno (Payback)
 
