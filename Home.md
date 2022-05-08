@@ -52,33 +52,66 @@ A estratégia de marketing durante os 24 meses será:
 * Custo mensal de Marketing nos próximos 4 meses (21º a 24º): **R$3.432,00**. 
 
 ### VPL
-| Período | Receita| VP Receita (4,25%a.a) | Custos Mensais|  VP Custos Totais (4,25%a.a)|  Índice Benefício-Custo (IBC)|  Custos Fixos|  Marketing|
+| Período| Receita| VP Receita (4,25%a.a)| Custos Mensais|  VP Custos Totais (4,25%a.a)|  Índice Benefício-Custo (IBC)|  Custos Fixos|  Marketing|
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ----|
-| 0 |   |   |   |   |   |  |   | 
-| 1 |   |   |   |   |   |  |   | 
-| 2 |   |   |   |   |   |  |   | 
-| 3 |   |   |   |   |   |  |   | 
-| 4 |   |   |   |   |   |  |   | 
-| 5 |   |   |   |   |   |  |   | 
-| 6 |   |   |   |   |   |  |   | 
-| 7 |   |   |   |   |   |  |   | 
-| 8 |   |   |   |   |   |  |   | 
-| 9 |   |   |   |   |   |  |   | 
-| 10 |   |   |   |   |   |   |   | 
-| 11 |   |   |   |   |   |   |   | 
-| 12 |   |   |   |   |   |   |   | 
-| 13 |   |   |   |   |   |   |   |
-| 14 |   |   |   |   |   |   |   |
-| 15 |   |   |   |   |   |   |   |
-| 16 |   |   |   |   |   |   |   | 
-| 17 |   |   |   |   |   |   |   |
-| 18 |   |   |   |   |   |   |   |
-| 19 |   |   |   |   |   |   |   |
-| 20 |   |   |   |   |   |   |   |
-| 21 |   |   |   |   |   |   |   |
-| 22 |   |   |   |   |   |   |   |
-| 23 |   |   |   |   |   |   |   |
-| 24 |   |   |   |   |   |   |   |
+| 0 | R$0,00| R$0,00| R$11.000,00| R$11.000,00| 0.00| R$11.000,00| R$0,00| 
+| 1 | R$0,00| R$0,00| R$11.000,00| R$10.551,56| 0.00| R$11.000,00| R$0,00| 
+| 2 | R$0,00| R$0,00| R$11.000,00| R$10.121,40| 0.00| R$11.000,00| R$0,00| 
+| 3 | R$700,00| R$617,83| R$3.858,00| R$3.405,13| 0.02| R$3.000,00| R$858,00| 
+| 4 | R$1.400,00| R$1.185,29| R$3.858,00| R$3.266,31| 0.05| R$3.000,00| R$858,00| 
+| 5 | R$2.100,00| R$1.705,45| R$3.858,00| R$3.133,16| 0.09| R$3.000,00| R$858,00| 
+| 6 | R$2.800,00| R$2.181,23| R$3.858,00| R$3.005,42| 0.14| R$3.000,00| R$858,00| 
+| 7 | R$3.500,00| R$2.615,38| R$3.858,00| R$2.882,90| 0.20| R$3.000,00| R$858,00| 
+| 8 | R$4.200,00| R$3.010,51| R$3.858,00| R$2.765,37| 0.26| R$3.000,00| R$858,00| 
+| 9 | R$5.600,00| R$3.850,38| R$4.716,00| R$3.242,57| 0.33| R$3.000,00| R$1.716,00| 
+| 10 | R$7.000,00| R$4.616,76| R$4.716,00| R$3.110,38| 0.42| R$3.000,00| R$1.716,00| 
+| 11 | R$8.400,00| R$5.314,26| R$4.716,00| R$2.989,58| 0.51| R$3.000,00| R$1.716,00| 
+| 12 | R$9.800,00| R$5.947,21| R$4.716,00| R$2.861,94| 0.61| R$3.000,00| R$1.716,00| 
+| 13 | R$11.200,00| R$6.519,72| R$4.716,00| R$2.745,27| 0.71| R$3.000,00| R$1.716,00|
+| 14 | R$12.600,00| R$7.035,67| R$4.716,00| R$2.633,35| 0.82| R$3.000,00| R$1.716,00|
+| 15 | R$14.700,00| R$7.873,65| R$5.574,00| R$2.985,56| 0.93| R$3.000,00| R$2.574,00|
+| 16 | R$16.800,00| R$8.631,62| R$5.574,00| R$2.863,85| 1.05| R$3.000,00| R$2.574,00| 
+| 17 | R$18.900,00| R$9.314,70| R$5.574,00| R$2.747,10| 1.18| R$3.000,00| R$2.574,00|
+| 18 | R$21.000,00| R$9.927,73| R$5.574,00| R$2.635,10| 1.32| R$3.000,00| R$2.574,00|
+| 19 | R$23.100,00| R$10.475,31| R$5.574,00| R$2.527,68| 1.46| R$3.000,00| R$2.574,00|
+| 20 | R$25.200,00| R$10.961,73| R$5.574,00| R$2.424,63| 1.60| R$3.000,00| R$2.574,00|
+| 21 | R$28.000,00| R$11.683,17| R$6.432,00| R$2.683,79| 1.75| R$3.000,00| R$3.432,00|
+| 22 | R$30.800,00| R$12.327,57| R$6.432,00| R$2.574,38| 1.90| R$3.000,00| R$3.432,00|
+| 23 | R$33.600,00| R$12.900,00| R$6.432,00| R$2.469,43| 2.05| R$3.000,00| R$3.432,00|
+| 24 | R$36.400,00| R$13.405,28| R$6.432,00| R$2.368,76| 2.21| R$3.000,00| R$3.432,00|
+
+Para o cálculo do VPL, deve-se utilizar o VP Receita total e subtrair o VP Custos totais do período de 24 meses, deste modo, obtêm-se os seguintes valores:
+
+		VPL = VP Receita - VP Despesas
+		VPL = R$152.100,47 - R$93.988,62
+		VPL = R$58.111,85.
+
+### Tabela de Novos Usuários
+
+| Período| Novos Usuários| Cancelamentos| Usuários ativos| Cliques| 
+| ------------ | ------------ | ------------ | ------------ | ------------ |
+| Criar produto| C  | R  |   |   |   
+| Editar produto  | U |  R |   |  U |   
+| Ver produto  | R |   |   |   |   
+| Deletar produto |  D |   |   | U  |   
+|  Criar matéria prima |   |  C |   |   |  R 
+| Editar matéria prima |  U |  U |   |   | R  
+|  Ver matéria prima|   |  R |   |   |   
+|  Deletar matéria prima| U  | D  |   |   |   
+|  Criar Venda|  RU |   |  C |  CU |   
+| Editar  Venda| RU  |   |  U | U  |   
+|  Ver Venda|   |   | R  |   |   
+| Deletar  Venda|  RU |   | D  |  RU |   
+| Criar  Fornecedor|   |   |   |   | C  
+| Editar  Fornecedor|   | RU  |   |   | U  
+| Ver  Fornecedor|   |   |   |   |  R 
+| Deletar  Fornecedor|   | RU  |   |   |  D 
+| Registrar produção| RU  |  RU |   |  CU |   
+| Emitir relatório mais vendidos  |   |   |R   | R  |   
+| Emitir relatório de materiais mais utilizados  |   | R  |   | R  |   
+|  Emitir relatório de produtos realizados |  R |   |   | R  |   
+|  Emitir relatório de tipos de produtos realizados |  R |   |   | R  |   
+
 ### CAC
 
 Custo de aquisição médio de clientes neste período, ficaria em:
@@ -204,9 +237,6 @@ Neste caso a entidade de fornecedor serve para adicionar uma funcionalidade, sen
 ### Matheus Melo Relatório
 
 ## Responsividade Mobile First
-
-
-
 
 
 
