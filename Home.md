@@ -160,6 +160,9 @@ Os Riscos do projeto são, principalmente:
 * Vazamento de informações dos clientes(falha de segurança)
 * Concorrência mais estabelecida no mercado pode dificultar, ERP's como: Bling, ERP Suíte, Actana, entre outras.
 
+### Slides Estoqueasy
+
+https://www.canva.com/design/DAFAHz1yrN8/5H6ZRNiq2MsoBMJQrivwBg/edit?utm_content=DAFAHz1yrN8&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton#1
 
 ## Processo de Negócio Principal 
 
