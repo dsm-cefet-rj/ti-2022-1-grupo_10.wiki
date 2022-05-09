@@ -26,19 +26,21 @@ Todos estes, sendo planos mensais. Dessa forma foi estipulado um ticket médio d
 
 * 2 Desenvolvedores Front-End (Estagiário): **R$1.500,00**.  
 
-* 1 Desenvolvedores Back-End (Estagiário): **R$1.500,00**.  
+* 2 Desenvolvedores Back-End (Estagiário): **R$1.500,00**.
 
-		Total Mensal: R$4.500,00 
+* 1 Desenvolvedor Full-Stack (Estagiário): **R$1.500,00**  
+
+		Total Mensal: R$7.500,00 
 
 **Gerente de Projetos:** 
 
-* 2 Gerentes de Projetos: **R$3.250,00** 
+* 4 Gerentes de Projetos (Júnior): **R$1.800,00** 
 
-		Total Mensal: R$6.500,00 
+		Total Mensal: R$7.200,00 
 
-Com isso o total necessário mensalmente (por 2 meses) será de **R$11.000,00**
+Com isso o total necessário mensalmente (por 2 meses) será de **R$14.700,00**
 
-**Pós-Desenvolvimento**: Apenas um desenvolvedor front-end será mantido para eventuais manutenções do software, assim como o back-end, mas não haverá mais a necessidade da presença de um gerente de projetos. Reduzindo o custo mensal para **R$3.000,00**, com possibilidade de aumento anual. 
+**Pós-Desenvolvimento**: Apenas o desenvolvedor full stack será mantido para eventuais manutenções do software, assim como haverá a necessidade de apenas um Gerente de Projetos responsável. Reduzindo o custo mensal para **R$3.300,00**, com possibilidade de aumento anual. 
 
 Em segundo plano, para a divulgação e marketing, serão utilizadas as plataformas Google Ads e Instagram Ads. Não haverá divulgação e marketing nos 2 primeiros meses de desenvolvimento do projeto. Numa simulação de orçamento na plataforma Google Ads, foi possível observar que com um investimento mensal de R$258,00, a média de cliques no anúncio seria de 360 cliques mensais, para facilitar o cálculo, utilizaremos 1% de taxa de conversão em assinaturas pelo Google Ads. Já no Instagram Ads é visto que com um investimento mensal de R$600,00, o alcance varia entre 50 mil a 70 mil impressões, tendo em média 225 cliques mensais, utilizaremos a mesma taxa de conversão de 1% por parte do Instagram Ads. Totalizando um gasto mensal de R$858,00 com marketing. A estratégia inicial de marketing seria a cada período de 6 meses, aumentar em 2x, 3x, 4x, o investimento inicial em marketing - para viabilizar a aquisição maior de clientes. O período escolhido foi de 6 meses, que é o contrato mínimo para a assinatura. 
 
@@ -54,37 +56,37 @@ A estratégia de marketing durante os 24 meses será:
 ### VPL
 | Período| Receita| VP Receita (4,25%a.a)| Custos Mensais|  VP Custos Totais (4,25%a.a)|  Índice Benefício-Custo (IBC)|  Custos Fixos|  Marketing|
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ----|
-| 0 | R$0,00| R$0,00| R$11.000,00| R$11.000,00| 0.00| R$11.000,00| R$0,00| 
-| 1 | R$0,00| R$0,00| R$11.000,00| R$10.551,56| 0.00| R$11.000,00| R$0,00| 
-| 2 | R$0,00| R$0,00| R$11.000,00| R$10.121,40| 0.00| R$11.000,00| R$0,00| 
-| 3 | R$700,00| R$617,83| R$3.858,00| R$3.405,13| 0.02| R$3.000,00| R$858,00| 
-| 4 | R$1.400,00| R$1.185,29| R$3.858,00| R$3.266,31| 0.05| R$3.000,00| R$858,00| 
-| 5 | R$2.100,00| R$1.705,45| R$3.858,00| R$3.133,16| 0.09| R$3.000,00| R$858,00| 
-| 6 | R$2.800,00| R$2.181,23| R$3.858,00| R$3.005,42| 0.14| R$3.000,00| R$858,00| 
-| 7 | R$3.500,00| R$2.615,38| R$3.858,00| R$2.882,90| 0.20| R$3.000,00| R$858,00| 
-| 8 | R$4.200,00| R$3.010,51| R$3.858,00| R$2.765,37| 0.26| R$3.000,00| R$858,00| 
-| 9 | R$5.600,00| R$3.850,38| R$4.716,00| R$3.242,57| 0.33| R$3.000,00| R$1.716,00| 
-| 10 | R$7.000,00| R$4.616,76| R$4.716,00| R$3.110,38| 0.42| R$3.000,00| R$1.716,00| 
-| 11 | R$8.400,00| R$5.314,26| R$4.716,00| R$2.989,58| 0.51| R$3.000,00| R$1.716,00| 
-| 12 | R$9.800,00| R$5.947,21| R$4.716,00| R$2.861,94| 0.61| R$3.000,00| R$1.716,00| 
-| 13 | R$11.200,00| R$6.519,72| R$4.716,00| R$2.745,27| 0.71| R$3.000,00| R$1.716,00|
-| 14 | R$12.600,00| R$7.035,67| R$4.716,00| R$2.633,35| 0.82| R$3.000,00| R$1.716,00|
-| 15 | R$14.700,00| R$7.873,65| R$5.574,00| R$2.985,56| 0.93| R$3.000,00| R$2.574,00|
-| 16 | R$16.800,00| R$8.631,62| R$5.574,00| R$2.863,85| 1.05| R$3.000,00| R$2.574,00| 
-| 17 | R$18.900,00| R$9.314,70| R$5.574,00| R$2.747,10| 1.18| R$3.000,00| R$2.574,00|
-| 18 | R$21.000,00| R$9.927,73| R$5.574,00| R$2.635,10| 1.32| R$3.000,00| R$2.574,00|
-| 19 | R$23.100,00| R$10.475,31| R$5.574,00| R$2.527,68| 1.46| R$3.000,00| R$2.574,00|
-| 20 | R$25.200,00| R$10.961,73| R$5.574,00| R$2.424,63| 1.60| R$3.000,00| R$2.574,00|
-| 21 | R$28.000,00| R$11.683,17| R$6.432,00| R$2.683,79| 1.75| R$3.000,00| R$3.432,00|
-| 22 | R$30.800,00| R$12.327,57| R$6.432,00| R$2.574,38| 1.90| R$3.000,00| R$3.432,00|
-| 23 | R$33.600,00| R$12.900,00| R$6.432,00| R$2.469,43| 2.05| R$3.000,00| R$3.432,00|
-| 24 | R$36.400,00| R$13.405,28| R$6.432,00| R$2.368,76| 2.21| R$3.000,00| R$3.432,00|
+| 0 | R$0,00| R$0,00| R$14.700,00| R$14.700,00| 0.00| R$14.700,00| R$0,00| 
+| 1 | R$0,00| R$0,00| R$14.700,00| R$14.100,72| 0.00| R$14.700,00| R$0,00| 
+| 2 | R$0,00| R$0,00| R$14.700,00| R$13.525,87| 0.00| R$14.700,00| R$0,00| 
+| 3 | R$700,00| R$617,83| R$4.158,00| R$3.669,92| 0.01| R$3.300,00| R$858,00| 
+| 4 | R$1.400,00| R$1.185,29| R$4.158,00| R$3.520,30| 0.04| R$3.300,00| R$858,00| 
+| 5 | R$2.100,00| R$1.705,45| R$4.158,00| R$3.376,79| 0.07| R$3.300,00| R$858,00| 
+| 6 | R$2.800,00| R$2.181,23| R$4.158,00| R$3.239,13| 0.12| R$3.300,00| R$858,00| 
+| 7 | R$3.500,00| R$2.615,38| R$4.158,00| R$3.107,08| 0.16| R$3.300,00| R$858,00| 
+| 8 | R$4.200,00| R$3.010,51| R$4.158,00| R$2.980,41| 0.21| R$3.300,00| R$858,00| 
+| 9 | R$5.600,00| R$3.850,38| R$5.016,00| R$3.448,84| 0.27| R$3.300,00| R$1.716,00| 
+| 10 | R$7.000,00| R$4.616,76| R$5.016,00| R$3.308,24| 0.35| R$3.300,00| R$1.716,00| 
+| 11 | R$8.400,00| R$5.314,26| R$5.016,00| R$3.173,37| 0.42| R$3.300,00| R$1.716,00| 
+| 12 | R$9.800,00| R$5.947,21| R$5.016,00| R$3.044,00| 0.51| R$3.300,00| R$1.716,00| 
+| 13 | R$11.200,00| R$6.519,72| R$5.016,00| R$2.919,90| 0.60| R$3.300,00| R$1.716,00|
+| 14 | R$12.600,00| R$7.035,67| R$5.016,00| R$2.800,87| 0.70| R$3.300,00| R$1.716,00|
+| 15 | R$14.700,00| R$7.873,65| R$5.874,00| R$3.146,25| 0.80| R$3.300,00| R$2.574,00|
+| 16 | R$16.800,00| R$8.631,62| R$5.874,00| R$3.017,98| 0.91| R$3.300,00| R$2.574,00| 
+| 17 | R$18.900,00| R$9.314,70| R$5.874,00| R$2.894,95| 1.03| R$3.300,00| R$2.574,00|
+| 18 | R$21.000,00| R$9.927,73| R$5.874,00| R$2.776,93| 1.15| R$3.300,00| R$2.574,00|
+| 19 | R$23.100,00| R$10.475,31| R$5.874,00| R$2.663,72| 1.27| R$3.300,00| R$2.574,00|
+| 20 | R$25.200,00| R$10.961,73| R$5.874,00| R$2.555,13| 1.41| R$3.300,00| R$2.574,00|
+| 21 | R$28.000,00| R$11.683,17| R$6.732,00| R$2.808,97| 1.54| R$3.300,00| R$3.432,00|
+| 22 | R$30.800,00| R$12.327,57| R$6.732,00| R$2.694,45| 1.68| R$3.300,00| R$3.432,00|
+| 23 | R$33.600,00| R$12.900,00| R$6.732,00| R$2.584,61| 1.82| R$3.300,00| R$3.432,00|
+| 24 | R$36.400,00| R$13.405,28| R$6.732,00| R$2.479,24| 1.97| R$3.300,00| R$3.432,00|
 
 Para o cálculo do VPL, deve-se utilizar o VP Receita total e subtrair o VP Custos totais do período de 24 meses, deste modo, obtêm-se os seguintes valores:
 
 		VPL = VP Receita - VP Despesas
-		VPL = R$152.100,47 - R$93.988,62
-		VPL = R$58.111,85
+		VPL = R$152.100,47 - R$108.537,67
+		VPL = R$43.562,80
 
 ### Tabela de Novos Usuários
 
@@ -121,10 +123,10 @@ Para o cálculo do VPL, deve-se utilizar o VP Receita total e subtrair o VP Cust
 O cálculo do IBC é simples, dado que:
 
 		IBC = VPL Fluxo de Benefícios / VPL Investimento Inicial (Período 0)
-		IBC = R$58.111,85 / R$11.000,00
-		IBC ≅ 5,28
+		IBC = R$43.562,80 / R$14.700,00
+		IBC ≅ 2,96
 
-O IBC total estimado, após o período de 24 meses é de aproximadamente **5,28**.
+O IBC total estimado, após o período de 24 meses é de aproximadamente **2,96**.
 
 ### CAC
 
@@ -138,7 +140,7 @@ A partir de um contrato mínimo de 6 meses, o LTV se estabelece em **R$840,00** 
 
 ### Período de Retorno (Payback)
 
-O período de retorno é de 16 meses, onde os custos já foram superados pelos ganhos.
+O período de retorno é de 17 meses, onde os custos já foram superados pelos ganhos.
 
 ### Benefícios
 
