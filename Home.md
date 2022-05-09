@@ -146,19 +146,19 @@ O período de retorno é de 17 meses, onde os custos já foram superados pelos g
 
 Os Benefícios do projeto são, principalmente:
 
-*Acesso rápido e facilitado aos documentos do cliente (ajuda na rastreabilidade)
-*Diminuição dos custos do cliente(menos impressão e/ou redução de espaço para armazenamento)
-*Segurança da informação através do controle de usuários
-*Aumento na produtividade (livre de preocupação)
+* Acesso rápido e facilitado aos documentos do cliente (ajuda na rastreabilidade)
+* Diminuição dos custos do cliente(menos impressão e/ou redução de espaço para armazenamento)
+* Segurança da informação através do controle de usuários
+* Aumento na produtividade (livre de preocupação)
 
 ### Riscos
 
 Os Riscos do projeto são, principalmente:
 
-*Não atender as expectativas do cliente
-*Má gestão financeira ao longo do crescimento do projeto
-*Vazamento de informações dos clientes(falha de segurança)
-*Concorrência mais estabelecida no mercado pode dificultar, ERP's como: Bling, ERP Suíte, Actana, entre outras.
+* Não atender as expectativas do cliente
+* Má gestão financeira ao longo do crescimento do projeto
+* Vazamento de informações dos clientes(falha de segurança)
+* Concorrência mais estabelecida no mercado pode dificultar, ERP's como: Bling, ERP Suíte, Actana, entre outras.
 
 
 ## Processo de Negócio Principal 
