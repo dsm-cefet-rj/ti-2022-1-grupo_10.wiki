@@ -84,7 +84,7 @@ Para o cálculo do VPL, deve-se utilizar o VP Receita total e subtrair o VP Cust
 
 		VPL = VP Receita - VP Despesas
 		VPL = R$152.100,47 - R$93.988,62
-		VPL = R$58.111,85.
+		VPL = R$58.111,85
 
 ### Tabela de Novos Usuários
 
@@ -114,7 +114,17 @@ Para o cálculo do VPL, deve-se utilizar o VP Receita total e subtrair o VP Cust
 | 21| 23| 3| 200| 2340| 
 | 22| 23| 3| 220| 2340| 
 | 23| 23| 3| 240| 2340|
-| 24| 23| 3| 260| 2340|     
+| 24| 23| 3| 260| 2340|
+
+### Índice Benefício Custo (IBC)
+
+O cálculo do IBC é simples, dado que:
+
+		IBC = VPL Fluxo de Benefícios / VPL Investimento Inicial (Período 0)
+		IBC = R$58.111,85 / R$11.000,00
+		IBC ≅ 5,28
+
+O IBC total estimado, após o período de 24 meses é de aproximadamente **5,28**.
 
 ### CAC
 
