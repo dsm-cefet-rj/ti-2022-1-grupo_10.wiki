@@ -40,7 +40,7 @@ Todos estes, sendo planos mensais. Dessa forma foi estipulado um ticket médio d
 
 Com isso o total necessário mensalmente (por 2 meses) será de **R$14.700,00**
 
-**Pós-Desenvolvimento**: Apenas o desenvolvedor full stack será mantido para eventuais manutenções do software, assim como haverá a necessidade de apenas um Gerente de Projetos responsável. Reduzindo o custo mensal para **R$3.300,00**, com possibilidade de aumento anual. 
+**Pós-Desenvolvimento**: Apenas o desenvolvedor full-stack será mantido para eventuais manutenções do software, assim como haverá a necessidade de apenas um Gerente de Projetos responsável. Reduzindo o custo mensal para **R$3.300,00**, com possibilidade de aumento anual. 
 
 Em segundo plano, para a divulgação e marketing, serão utilizadas as plataformas Google Ads e Instagram Ads. Não haverá divulgação e marketing nos 2 primeiros meses de desenvolvimento do projeto. Numa simulação de orçamento na plataforma Google Ads, foi possível observar que com um investimento mensal de R$258,00, a média de cliques no anúncio seria de 360 cliques mensais, para facilitar o cálculo, utilizaremos 1% de taxa de conversão em assinaturas pelo Google Ads. Já no Instagram Ads é visto que com um investimento mensal de R$600,00, o alcance varia entre 50 mil a 70 mil impressões, tendo em média 225 cliques mensais, utilizaremos a mesma taxa de conversão de 1% por parte do Instagram Ads. Totalizando um gasto mensal de R$858,00 com marketing. A estratégia inicial de marketing seria a cada período de 6 meses, aumentar em 2x, 3x, 4x, o investimento inicial em marketing - para viabilizar a aquisição maior de clientes. O período escolhido foi de 6 meses, que é o contrato mínimo para a assinatura. 
 
@@ -144,11 +144,21 @@ O período de retorno é de 17 meses, onde os custos já foram superados pelos g
 
 ### Benefícios
 
-.
+Os Benefícios do projeto são, principalmente:
+
+*Acesso rápido e facilitado aos documentos do cliente (ajuda na rastreabilidade)
+*Diminuição dos custos do cliente(menos impressão e/ou redução de espaço para armazenamento)
+*Segurança da informação através do controle de usuários
+*Aumento na produtividade (livre de preocupação)
 
 ### Riscos
 
-.
+Os Riscos do projeto são, principalmente:
+
+*Não atender as expectativas do cliente
+*Má gestão financeira ao longo do crescimento do projeto
+*Vazamento de informações dos clientes(falha de segurança)
+*Concorrência mais estabelecida no mercado pode dificultar, ERP's como: Bling, ERP Suíte, Actana, entre outras.
 
 
 ## Processo de Negócio Principal 
