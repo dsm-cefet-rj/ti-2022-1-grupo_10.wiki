@@ -265,7 +265,7 @@ Como será uma plataforma com pagamentos por assinatura, o usuario não terá pe
 18. Deletar Matéria-prima
 19. Deletar Venda
 20. Deletar fornecedor
-21.Emitir relatório de tipos de produtos realizados 
+21. Emitir relatório de tipos de produtos realizados 
 
 Neste caso a entidade de fornecedor serve para adicionar uma funcionalidade, sendo esta a de fornecer mais informações de onde comprar uma matéria prima quando esta estiver acabando, por isso sua menor importância
 
