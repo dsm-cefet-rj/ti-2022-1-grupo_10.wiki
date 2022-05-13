@@ -249,8 +249,6 @@ Como será uma plataforma com pagamentos por assinatura, o usuario não terá pe
 2. Emitir relatório de produtos realizados
 3. Emitir relatório de materiais mais utilizados
 4. Emitir relatório mais vendidos
-Esses são as principais funcionalidades onde o valor para o cliente é obtido.
-
 5. Criar Produto
 6. Criar matéria prima
 7. Ler Produto
@@ -260,19 +258,16 @@ Esses são as principais funcionalidades onde o valor para o cliente é obtido.
 11. Editar Produto
 12. Editar Matéria Prima
 13. Editar Venda
-
-Essas funcionalidades possibilitam as mais importantes ou fazem parte do fluxo principal (como no caso de cadastro do produto)
-
 14. Criar Fornecedor
 15. Ler Fornecedor
 16. Editar Fornecedor
 17. Deletar Produto
-18. Deletar Materia-prima
+18. Deletar Matéria-prima
 19. Deletar Venda
 20. Deletar fornecedor
 21.Emitir relatório de tipos de produtos realizados 
 
-Neste caso a entidade de fornecedor serve para adicionar uma funcionalidade, sendo esta a de fornecer mais informações de onde comprar uma matéria prima quando esta estiver acabando.
+Neste caso a entidade de fornecedor serve para adicionar uma funcionalidade, sendo esta a de fornecer mais informações de onde comprar uma matéria prima quando esta estiver acabando, por isso sua menor importância
 
 ## Definição dos responsáveis por Entidade
 
