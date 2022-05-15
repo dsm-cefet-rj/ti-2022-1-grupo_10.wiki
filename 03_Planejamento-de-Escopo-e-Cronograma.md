@@ -3,5 +3,3 @@
 
 ### Cronograma
 
-![EstoquEASY.xlsx](https://github.com/dsm-cefet-rj/ti-2022-1-grupo_10/files/8695885/EstoquEASY.xlsx)
-
