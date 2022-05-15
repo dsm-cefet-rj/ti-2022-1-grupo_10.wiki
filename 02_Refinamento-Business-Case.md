@@ -7,11 +7,11 @@ Em primeiro plano, deve-se analisar em que contexto o software estará, houve um
 
 Todos estes, sendo planos mensais. Dessa forma foi estipulado um ticket médio de:
 
-		R$140,00 por pessoa. 
+		R$90,00 por pessoa. 
 
 *Churn Rate e CAC não foram encontradas informações suficientes, portanto, serão valores estimados.*
 
-**Despesas Fixas (Primeiros 2 meses, tempo hábil para o Desenvolvimento do Projeto):** 
+**Despesas Fixas (Primeiros 3 meses, tempo hábil para o Desenvolvimento do Projeto):** 
 
 **Devs:**
 
@@ -29,7 +29,7 @@ Todos estes, sendo planos mensais. Dessa forma foi estipulado um ticket médio d
 
 		Total Mensal: R$7.200,00 
 
-Com isso o total necessário mensalmente (por 2 meses) será de **R$14.700,00**
+Com isso o total necessário mensalmente (por 3 meses) será de **R$14.700,00**
 
 **Pós-Desenvolvimento**: Apenas o desenvolvedor full-stack será mantido para eventuais manutenções do software, assim como haverá a necessidade de apenas um Gerente de Projetos responsável. Reduzindo o custo mensal para **R$3.300,00**, com possibilidade de aumento anual. 
 
@@ -38,11 +38,11 @@ Em segundo plano, para a divulgação e marketing, serão utilizadas as platafor
  
 A estratégia de marketing durante os 24 meses será: 
 
-* Custo mensal de Marketing nos primeiros 2 meses (1º e 2º): **R$0,00**. 
-* Custo mensal de Marketing nos próximos 6 meses (3º a 8º): **R$858,00**. 
-* Custo mensal de Marketing nos próximos 6 meses (9º a 14º): **R$1.716,00**. 
-* Custo mensal de Marketing nos próximos 6 meses (15º a 20º): **R$2.574,00**. 
-* Custo mensal de Marketing nos próximos 4 meses (21º a 24º): **R$3.432,00**. 
+* Custo mensal de Marketing nos primeiros 3 meses (1º a 3º): **R$0,00**. 
+* Custo mensal de Marketing nos próximos 6 meses (4º a 9º): **R$858,00**. 
+* Custo mensal de Marketing nos próximos 6 meses (10º a 15º): **R$1.716,00**. 
+* Custo mensal de Marketing nos próximos 6 meses (16º a 21º): **R$2.574,00**. 
+* Custo mensal de Marketing nos próximos 3 meses (22º a 24º): **R$3.432,00**. 
 
 ### VPL
 | Período| Receita| VP Receita (4,25%a.a)| Custos Mensais|  VP Custos Totais (4,25%a.a)|  Índice Benefício-Custo (IBC)|  Custos Fixos|  Marketing|
@@ -76,8 +76,8 @@ A estratégia de marketing durante os 24 meses será:
 Para o cálculo do VPL, deve-se utilizar o VP Receita total e subtrair o VP Custos totais do período de 24 meses, deste modo, obtêm-se os seguintes valores:
 
 		VPL = VP Receita - VP Despesas
-		VPL = R$152.100,47 - R$108.537,67
-		VPL = R$43.562,80
+		VPL = R$127.222,47 - R$103.142,21
+		VPL = R$24.080,56
 
 ### Tabela de Novos Usuários
 
@@ -114,24 +114,24 @@ Para o cálculo do VPL, deve-se utilizar o VP Receita total e subtrair o VP Cust
 O cálculo do IBC é simples, dado que:
 
 		IBC = VPL Fluxo de Benefícios / VPL Investimento Inicial (Período 0)
-		IBC = R$43.562,80 / R$14.700,00
-		IBC ≅ 2,96
+		IBC = R$24.080,56 / R$14.700,00
+		IBC ≅ 1,64
 
-O IBC total estimado, após o período de 24 meses é de aproximadamente **2,96**.
+O IBC total estimado, após o período de 24 meses é de aproximadamente **1,64**.
 
 ### CAC
 
 Custo de aquisição médio de clientes neste período, ficaria em:
 
-		R$157,30.
+		R$140,25.
 
 ### Lifetime Value (LTV) 
 
-A partir de um contrato mínimo de 6 meses, o LTV se estabelece em **R$840,00** por usuário, uma vez que o valor mensal é de **R$140,00**.
+A partir de um contrato mínimo de 3 meses, o LTV se estabelece em **R$270,00** por usuário, uma vez que o valor mensal é de **R$90,00**.
 
 ### Período de Retorno (Payback)
 
-O período de retorno é de 17 meses, onde os custos já foram superados pelos ganhos.
+O período de retorno é de 19 meses, onde os custos já foram superados pelos ganhos.
 
 ### Benefícios
 
