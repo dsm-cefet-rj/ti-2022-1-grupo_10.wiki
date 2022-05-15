@@ -1,1 +1,1 @@
-Welcome to the ti-2022-1-grupo_10 wiki!
+Bem vindos a Wiki do Grupo 10, desenvolvedor do Software EstoquEASY!
