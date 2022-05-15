@@ -1,3 +1,4 @@
+## Business Case
 Em primeiro plano, deve-se analisar em que contexto o software estará, houve uma consulta sobre o mercado em que o software está inserido e foi simulado com base nesses dados as tabelas a serem apresentadas. Sobre o valor do produto foram consultados 3 concorrentes:
 
 1. **Concorrente X**: Entre R$129,90 e R$169,90.
