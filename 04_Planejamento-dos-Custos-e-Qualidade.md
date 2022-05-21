@@ -7,11 +7,11 @@
 ### Responsável por cada Entidade
 | Responsável| Entidade|
 | ---- | ---- |
-| Gabriel Moraes| adsad|
-| Lucca Borges| adsad|
-| Marcos Paulo| adsad|
-| Matheus Maia| adsad|
-| Matheus Melo| adsad|
+| Gabriel Moraes| Fornecedor|
+| Lucca Borges| Produto|
+| Marcos Paulo| Venda|
+| Matheus Maia| Matéria-prima|
+| Matheus Melo| Relatório|
 ### Ferramentas
 
 VCS (Git)
