@@ -5,8 +5,8 @@
 ### Testes
 .
 ### Responsável por cada Entidade
-| Responsável| Entidade 
-| Matheus Maia| 
+| Responsável| Entidade |
+| Matheus Maia| |
 ### Ferramentas
 
 VCS (Git)
