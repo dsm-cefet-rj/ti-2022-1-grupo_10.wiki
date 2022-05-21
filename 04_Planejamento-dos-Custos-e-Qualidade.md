@@ -1,6 +1,6 @@
 ## Orçamento
 .
-## Metas de Qualidade
+## Plano de Qualidade
 .
 ### Testes
 .
