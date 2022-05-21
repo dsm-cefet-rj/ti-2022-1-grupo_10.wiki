@@ -7,7 +7,11 @@
 ### Responsável por cada Entidade
 | Responsável| Entidade|
 | ---- | ---- |
-| Matheus Maia| adsad|
+| Gabriel Moraes| adsad|
+| Lucca| adsad|
+| Gabriel Moraes| adsad|
+| Gabriel Moraes| adsad|
+| Gabriel Moraes| adsad|
 ### Ferramentas
 
 VCS (Git)
