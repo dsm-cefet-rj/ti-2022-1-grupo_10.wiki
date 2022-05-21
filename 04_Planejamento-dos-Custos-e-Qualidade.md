@@ -5,6 +5,7 @@
 ### Testes
 .
 ### Responsável por cada Entidade
+
 | Responsável| Entidade|
 | ---- | ---- |
 | Gabriel Moraes| Fornecedor|
@@ -12,6 +13,7 @@
 | Marcos Paulo| Venda|
 | Matheus Maia| Matéria-prima|
 | Matheus Melo| Relatório|
+
 ### Ferramentas
 
 VCS (Git)
