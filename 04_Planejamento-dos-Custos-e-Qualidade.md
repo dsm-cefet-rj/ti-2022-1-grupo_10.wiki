@@ -6,7 +6,7 @@
 .
 ### Responsável por cada Entidade
 | Responsável| Entidade 
-| Mat
+| Matheus Maia| 
 ### Ferramentas
 
 VCS (Git)
