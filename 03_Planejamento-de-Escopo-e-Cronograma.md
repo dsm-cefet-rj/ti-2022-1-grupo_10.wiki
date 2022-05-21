@@ -1,5 +1,6 @@
 ### EAP
-![EAP_EstoquEASY](https://user-images.githubusercontent.com/78830573/168485958-8c40b009-8fdc-4b35-bb45-19f042dc7ec6.png)
+![EAP_EstoquEASY (1)](https://user-images.githubusercontent.com/78830573/169666255-d53884bd-2dcb-4c79-afb3-264fb314c044.png)
+
 
 ### Cronograma
 ![EstoquEASY_page-0001](https://user-images.githubusercontent.com/78830573/169665905-87525b51-bca2-49a7-b363-a3719aa12788.jpg)
