@@ -8,7 +8,7 @@
 | Responsável| Entidade|
 | ---- | ---- |
 | Gabriel Moraes| adsad|
-| Lucca| adsad|
+| Lucca Borges| adsad|
 | Gabriel Moraes| adsad|
 | Gabriel Moraes| adsad|
 | Gabriel Moraes| adsad|
