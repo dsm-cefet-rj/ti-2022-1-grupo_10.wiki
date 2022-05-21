@@ -9,9 +9,9 @@
 | ---- | ---- |
 | Gabriel Moraes| adsad|
 | Lucca Borges| adsad|
-| Gabriel Moraes| adsad|
-| Gabriel Moraes| adsad|
-| Gabriel Moraes| adsad|
+| Marcos Paulo| adsad|
+| Matheus Maia| adsad|
+| Matheus Melo| adsad|
 ### Ferramentas
 
 VCS (Git)
