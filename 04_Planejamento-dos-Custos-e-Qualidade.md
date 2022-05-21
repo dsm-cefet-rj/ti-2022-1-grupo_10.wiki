@@ -18,7 +18,7 @@ VCS (Git)
 
 Repositório Online (GitHub)
 
-Comunicação entre as partes (Discord e WhatsApp)
+Comunicação entre as partes (Discord, Microsoft Teams e WhatsApp)
 
 Software para a gerencia do projeto (Project Libre)
 
