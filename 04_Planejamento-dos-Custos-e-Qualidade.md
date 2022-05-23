@@ -4,8 +4,9 @@
 | Custos| Valor (em R$)|
 | ---- | ---- |
 | Custos de Trabalho:| R$18.358,88|
-| Reserva de Contingência (8%):| R$1.468,75|
-| Total:| R$19.827,63|
+| Servidores NodeJS:| R$183,34|
+| Banco de Dados (MongoDB): | R$0,00|
+| Total:| R$18.542,22|
 
 ## Plano de Qualidade
 ### Padrões de Qualidade 
