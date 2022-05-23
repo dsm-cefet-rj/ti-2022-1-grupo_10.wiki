@@ -1,8 +1,9 @@
 ## Orçamento
-![image](https://user-images.githubusercontent.com/78830573/169732348-a0c24f85-0669-476c-9dac-21fc6d8cf0bc.png)
+
+![Orçamento-1](https://user-images.githubusercontent.com/78830573/169736202-631a7580-2de3-4d0b-88d1-1dc56e120c40.jpg)
+
 
 ## Plano de Qualidade
-
 ### Padrões de Qualidade 
 
 Ao longo do desenvolvimento do projeto, as entregas serão divididas em tarefas menores, além de seguir padrões como uso de boas práticas de programação, como comentários e nomenclatura autoexplicativa de variáveis facilitando uma possível manutenção e sua própria compreensão, reduzindo a margem de erros e garantindo a qualidade do produto.
