@@ -1,7 +1,6 @@
 ## Orçamento
 
-![Orçamento-1](https://user-images.githubusercontent.com/78830573/169736202-631a7580-2de3-4d0b-88d1-1dc56e120c40.jpg)
-
+![abcd-1](https://user-images.githubusercontent.com/78830573/169739231-eb3cf9f4-2558-493c-bd8e-914ec7484b0b.jpg)
 
 ## Plano de Qualidade
 ### Padrões de Qualidade 
