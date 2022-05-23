@@ -1,6 +1,11 @@
 ## Orçamento
-
 ![abcd-1](https://user-images.githubusercontent.com/78830573/169739231-eb3cf9f4-2558-493c-bd8e-914ec7484b0b.jpg)
+
+| Custos| Valor (em R$)|
+| ---- | ---- |
+| Custos de Trabalho:| R$18.358,88|
+| Reserva de Contingência (8%):| R$1.468,75|
+| Total:| R$19.827,63|
 
 ## Plano de Qualidade
 ### Padrões de Qualidade 
