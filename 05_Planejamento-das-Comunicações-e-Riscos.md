@@ -36,5 +36,6 @@
 
 ### Análise Quantitativa dos Riscos
 
-![aqr](https://user-images.githubusercontent.com/62015154/172083917-a647ddef-38e8-47d0-80e8-9cce5da7ab4b.JPG)
+![image](https://user-images.githubusercontent.com/105123428/172259003-9f97251d-f2a9-4444-ac60-b271848b1e2c.png)
+
 
