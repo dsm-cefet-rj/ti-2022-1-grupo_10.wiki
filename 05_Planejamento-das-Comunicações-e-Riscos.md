@@ -28,7 +28,7 @@
 
 ### Estrutura Analítica de Risco
 
-![ear](https://user-images.githubusercontent.com/62015154/172083736-7050f458-fded-43b2-8605-344981ffea0b.JPG)
+![image](https://user-images.githubusercontent.com/105123428/172267598-611aaed7-f38f-4468-90be-69bfbdf3684b.png)
 
 ### Definições de Probabilidade e Impacto
 
@@ -36,6 +36,7 @@
 
 ### Análise Qualitativa dos Riscos
 
-![image](https://user-images.githubusercontent.com/105123428/172259003-9f97251d-f2a9-4444-ac60-b271848b1e2c.png)
+![image](https://user-images.githubusercontent.com/105123428/172267643-7f7dc454-d30a-4626-a35f-bf0a7ccac8c7.png)
+
 
 
