@@ -2,14 +2,14 @@
 
 | Tipo de Comunicação| Público-alvo| Método| Frequência| Formato| Remetente
 | --| --| --| --| --| --
-| Agendamento de Reunião| Desenvolvedores| WhatsApp| Semanalmente| Mensagem| Gestão
+| Agendamento de Reunião| Desenvolvedores| Microsoft Teams ou WhatsApp| Semanalmente| Mensagem| Gestão
 | Entrega de Documentos| CEO| GitHub da Equipe| Semanalmente| Página do Wiki| Gestão
 | Entrega de Código| CEO| GitHub da Equipe| Semanalmente| Repositórios| Desenvolvedores
 | Apresentação Semanal de Gestão| CEO| Presencial| Semanalmente| Apresentação| Gestão
 | Apresentação Semanal dos Desenvolvedores| CEO| Presencial| Semanalmente| Apresentação| Desenvolvedores
-| Reunião de Gestão| Gestão| Discord| Semanalmente| Chamada |Gestão
-| Reunião dos Desenvolvedores| Desenvolvedores| Discord| Semanalmente| Chamada| Desenvolvedores
-| Coleta de Informações | Gestão| WhatsApp| Semanalmente| Mensagem| Desenvolvedores
+| Reunião de Gestão| Gestão| Microsoft Teams ou Discord| Semanalmente| Chamada |Gestão
+| Reunião dos Desenvolvedores| Desenvolvedores| Microsoft Teams ou Discord| Semanalmente| Chamada| Desenvolvedores
+| Coleta de Informações | Gestão| Microsoft Teams ou WhatsApp| Semanalmente| Mensagem| Desenvolvedores
 
 ### Premissas e Restrições
 
@@ -21,7 +21,7 @@
 * Críticas a processos ou procedimentos utilizados no projeto serão bem-vindas.
 * Críticas a pessoas presentes ou ausentes nas reuniões não serão permitidas.
 * É importante que todos participem das reuniões, mesmo com pontos de vistas diferentes.
-* Caso não seja possível a participação, pontos discutidos na reunião serão enviados sempre por mensagem via WhatsApp.
+* Caso não seja possível a participação, pontos discutidos na reunião serão enviados sempre por mensagem via Microsoft Teams e WhatsApp.
 * Deve haver sempre no mínimo um gestor presente nas reuniões dos desenvolvedores e vice-versa.
 
 ## Riscos
