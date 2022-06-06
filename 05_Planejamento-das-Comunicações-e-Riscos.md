@@ -23,3 +23,17 @@
 * É importante que todos participem das reuniões, mesmo com pontos de vistas diferentes.
 * Caso não seja possível a participação, pontos discutidos na reunião serão enviados sempre por mensagem via WhatsApp.
 
+## Riscos
+
+### Estrutura Analítica de Risco
+
+![ear](https://user-images.githubusercontent.com/62015154/172083736-7050f458-fded-43b2-8605-344981ffea0b.JPG)
+
+### Definições de Probabilidade e Impacto
+
+![dpi](https://user-images.githubusercontent.com/62015154/172083773-e117068f-a3ca-4918-88cb-5b43bed91239.JPG)
+
+### Análise Quantitativa dos Riscos
+
+![aqr](https://user-images.githubusercontent.com/62015154/172083917-a647ddef-38e8-47d0-80e8-9cce5da7ab4b.JPG)
+
