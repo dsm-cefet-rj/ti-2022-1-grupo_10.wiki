@@ -34,7 +34,7 @@
 
 ![dpi](https://user-images.githubusercontent.com/62015154/172083773-e117068f-a3ca-4918-88cb-5b43bed91239.JPG)
 
-### Análise Quantitativa dos Riscos
+### Análise Qualitativa dos Riscos
 
 ![image](https://user-images.githubusercontent.com/105123428/172259003-9f97251d-f2a9-4444-ac60-b271848b1e2c.png)
 
