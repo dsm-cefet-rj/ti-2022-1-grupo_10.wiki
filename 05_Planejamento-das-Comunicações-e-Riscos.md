@@ -19,9 +19,10 @@
 ### Código de Conduta
 
 * Críticas a processos ou procedimentos utilizados no projeto serão bem-vindas.
-* Críticas a pessoas presentes ou ausentes não serão permitidas.
+* Críticas a pessoas presentes ou ausentes nas reuniões não serão permitidas.
 * É importante que todos participem das reuniões, mesmo com pontos de vistas diferentes.
 * Caso não seja possível a participação, pontos discutidos na reunião serão enviados sempre por mensagem via WhatsApp.
+* Deve haver sempre no mínimo um gestor presente nas reuniões dos desenvolvedores e vice-versa.
 
 ## Riscos
 
