@@ -6,3 +6,5 @@
 
 ### Índice de Desempenho
 
+		SPI = 20 ENTREGUES / 29 PLANEJADOS
+		SPI ≅ 0,69
