@@ -1,6 +1,7 @@
 ## Status Report
 
 ![image](https://user-images.githubusercontent.com/78830573/174525744-9fb3cfb2-8752-41e0-a282-c42bab4e8dac.png)
+[Status Report (20_06_2022) - Página1.pdf](https://github.com/dsm-cefet-rj/ti-2022-1-grupo_10/files/8937536/Status.Report.20_06_2022.-.Pagina1.pdf)
 
 ## Valor Agregado
 ![Valor Agregado](https://user-images.githubusercontent.com/78830573/174494840-7007c01e-cb19-4cf4-8895-cb5c9a3733f4.png)
