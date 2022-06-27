@@ -12,9 +12,8 @@
 
 ### Report de Qualidade
 
-| | | | 
-|--|--|--|--
-| | | | 
-| | | | 
-| | | | 
-| | | | 
+* Testes estão sendo feitos a cada versão de software (ainda não houve atrasos de entrega).
+* Seguem todos os responsáveis por cada entidade mantidos.
+* Sobre as ferramentas utilizadas, com exceção do MongoDB, não houveram dificuldades até o momento.
+* Entidades parcialmente integradas ao Banco de Dados (Produto e Matéria-prima), faltando apenas Fornecedor, Venda e Relatório.
+* Comunicação entre desenvolvedores e gestores se mantém sadia, até o momento sem desentendimentos.
