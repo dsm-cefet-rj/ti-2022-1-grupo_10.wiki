@@ -15,5 +15,19 @@
 ### Report de Qualidade
 
 - Várias contas acessando o mesmo perfil
+![image](https://user-images.githubusercontent.com/61125269/177221268-7710181a-993d-42f5-aa07-9c314af3a3ee.png)
+
 - Sem perfil de acesso de administrador
+
+
+
 - Duas entidades incompletas: Vendas e Fornecedores
+
+![image](https://user-images.githubusercontent.com/61125269/177221316-85d4240e-944b-4f5c-b863-1e5ce800f9d1.png)
+
+
+
+
+
+
+
