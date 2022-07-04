@@ -10,4 +10,6 @@
 | 30/06/2022| Teams| Desenvolvedores e Gestores| Pontos sobre próxima apresentação e definição de tarefas, como integrar fornecedores e venda ao Banco de Dados
 | 01/07/2022| Teams| Gestores| Atualizações para o Status Report semanal e controle de qualidade
 
-![image](https://user-images.githubusercontent.com/78830573/177066150-60ceb850-0919-468d-b46d-9d7618e41c56.png)
+![image](https://user-images.githubusercontent.com/78830573/177066846-5b4c11b2-2b35-42d3-9e64-acd744a9d1d3.png)
+
+### Report de Qualidade
