@@ -15,9 +15,11 @@
 ### Report de Qualidade
 
 - Várias contas acessando o mesmo perfil
+- Sem perfil de acesso de administrador
+
 ![image](https://user-images.githubusercontent.com/61125269/177221268-7710181a-993d-42f5-aa07-9c314af3a3ee.png)
 
-- Sem perfil de acesso de administrador
+
 
 
 
