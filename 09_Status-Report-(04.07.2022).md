@@ -13,3 +13,7 @@
 ![image](https://user-images.githubusercontent.com/78830573/177066846-5b4c11b2-2b35-42d3-9e64-acd744a9d1d3.png)
 
 ### Report de Qualidade
+
+- Várias contas acessando o mesmo perfil
+- Sem perfil de acesso de administrador
+- Duas entidades incompletas: Vendas e Fornecedores
