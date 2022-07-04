@@ -11,7 +11,7 @@
 ## Plano de Qualidade
 ### Padrões de Qualidade 
 
-Ao longo do desenvolvimento do projeto, as entregas serão divididas em tarefas menores, além de seguir padrões como uso de boas práticas de programação que serão analisadas pela ferramenta VeraCode (provê um conjunto de ferramentas de revisão de código, encontrando vulnerabilidades, permitindo automatizar testes e acelerando o desenvolvimento do projeto) em conjunto com comentários e nomenclatura autoexplicativa de variáveis facilitando uma possível manutenção e sua própria compreensão, reduzindo a margem de erros e garantindo a qualidade do produto.
+Ao longo do desenvolvimento do projeto, as entregas serão divididas em tarefas menores, além de seguir padrões como uso de boas práticas de programação em conjunto com comentários e nomenclatura autoexplicativa de variáveis facilitando uma possível manutenção e sua própria compreensão, reduzindo a margem de erros e garantindo a qualidade do produto.
 
 ### Meta Principal
 
