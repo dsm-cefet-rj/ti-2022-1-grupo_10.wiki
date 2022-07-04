@@ -17,3 +17,9 @@
 * Sobre as ferramentas utilizadas, com exceção do MongoDB, não houveram dificuldades até o momento.
 * Entidades parcialmente integradas ao Banco de Dados (Produto e Matéria-prima), faltando apenas Fornecedor, Venda e Relatório.
 * Comunicação entre desenvolvedores e gestores se mantém sadia, até o momento sem desentendimentos.
+
+![image](https://user-images.githubusercontent.com/61125269/177220927-2fec9da2-85f7-4298-82f4-e0d40f29b90e.png)
+
+![image](https://user-images.githubusercontent.com/61125269/177221046-6573e685-d8a9-467a-99bc-57f93059fb33.png)
+
+![image](https://user-images.githubusercontent.com/61125269/177221061-52874cc3-d075-42d7-a5da-fb6459b461e3.png)
