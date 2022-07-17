@@ -66,6 +66,11 @@ este arquivo contêm as rotas de vendas afim de fornecer as funções que serão
 
 ## app
 
+Neste arquivo é feito a conexão com o mongoDB (utilizado como banco de dados do backend) através do mongoose, além de ser definido quais rotas serão utilizadas para cada entidade.
+
 ## authenticate
 
+Neste arquivo é definido a estratégia de autenticação do usuário utilizando passport e token JWT, além de ser criado o token na hora de acesso do usuário às entidades do front end
+
 ## config
+Neste arquivo é configurado a url de acesso ao mongoDB, caso sua url seja diferente da padrão, é recomendado alterá-lo aqui
